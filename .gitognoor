@@ -1,5 +1,6 @@
 node_modules/
 .env
+public/temp/
 # Created by https://mrkandreev.name/snippets/gitignore-generator/#Node
 # Edit at https://mrkandreev.name/snippets/gitignore-generator/#Node
 
